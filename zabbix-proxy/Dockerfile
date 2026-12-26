@@ -1,5 +1,5 @@
 # https://developers.home-assistant.io/docs/apps/configuration#app-dockerfile
-FROM zabbix/zabbix-proxy-sqlite3:alpine-8.0.0
+FROM zabbix/zabbix-proxy-sqlite3:alpine-8.0.1
 
 USER root
 
